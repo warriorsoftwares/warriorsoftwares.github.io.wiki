@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="YOUR_LOGO_IMAGE_URL_HERE" alt="Masters Quizzes Pro Logo" width="160" />
+<img src="https://github.io" alt="Masters Quizzes Pro Logo" width="160" />
 
 # 🎓 Masters Quizzes Pro
 
@@ -73,11 +73,14 @@
 Have questions, feedback, or need assistance? Reach out to our team:
 
 * **Email:** [termtestappowner@gmail.com](mailto:termtestappowner@gmail.com)
-* **In-App Help:** Check *How to Play*, *About Us*, and *Privacy Policy* inside the Main Menu.
+* **Privacy Policy:** [View Privacy Policy](https://github.io/privacy.html)
+* **In-App Help:** Check *How to Play* and *About Us* inside the Main Menu.
 
 ---
 
 <div align="center">
+
+<img src="https://github.io/icon-512.png" alt="Masters Quizzes Pro App Icon" width="48" />
 
 **Created by Warrior Softwares**  
 © 2026 Warrior Softwares. All Rights Reserved.
